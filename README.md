@@ -13,6 +13,12 @@ A computer networking laboratory portfolio from the American University of Sharj
 | [03 — Host configuration](labs/03-host-configuration.md) | Connectivity and Ethernet | ICMP, Windows network diagnostics, MAC addressing and T568A/B |
 | [04 — Router hardware](labs/04-router-inspection.md) | Cisco 1941 ISR inspection | Console management, Cisco IOS, interface status and hardware resources |
 
+## Engineering highlights
+
+- Design IPv4 subnets and interpret IPv6 address scopes.
+- Diagnose host connectivity using network utilities and ICMP.
+- Inspect Cisco router interfaces and hardware through console management.
+
 ## Network architecture
 
 The following conceptual topology illustrates how the addressing, host configuration and router concepts fit together.
