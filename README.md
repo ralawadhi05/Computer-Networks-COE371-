@@ -92,6 +92,5 @@ flowchart TD
 
 ## About this portfolio
 
-The linked pages are concise technical summaries of the laboratory work, with illustrative diagrams and selected observations. Original assessment sheets and device-specific identifiers are kept private.
 
 **Rouda Alawadhi** — Computer Engineering, American University of Sharjah. Labs 3 and 4 were completed with Jory Alkhoori.
